@@ -1,7 +1,11 @@
 .next/
 node_modules/
 *.db
+*.db-shm
+*.db-wal
 *.sqlite
 .env.local
 .env*.local
 out/
+.omc/
+tsconfig.tsbuildinfo
