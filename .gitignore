@@ -1,0 +1,7 @@
+.next/
+node_modules/
+*.db
+*.sqlite
+.env.local
+.env*.local
+out/

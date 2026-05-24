@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"npm run lint 2>&1 && npm run build 2>&1\",\"timeout\":120000}",
+  "error": "Exit code 1\n\n> apisnap@0.1.0 lint\n> eslint\n\n\n/Users/hongpaul/develop/project-persnol/claude-auto-idea/projects/apisnap/app/diff/page.tsx\n  54:9  error  Do not use an `<a>` element to navigate to `/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages  @next/next/no-html-link-for-pages\n\n/Users/hongpaul/develop/project-persnol/claude-auto-idea/projects/apisnap/app/layout.tsx\n  19:13  error  Do not use an `<a>` element to navigate to `/`. Use `<Lin...",
+  "timestamp": "2026-05-24T13:09:22.212Z",
+  "retry_count": 2
+}
